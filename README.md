@@ -31,4 +31,4 @@ This repository contains 100 Python programming questions and their solutions. T
 
 ## 👨‍💻 Author
 
-**Roopesh Poojary**
+**Roopesh Kumar**
